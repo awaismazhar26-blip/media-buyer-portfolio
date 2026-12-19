@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0b10">
+<title>Meta Ads Media Buyer Portfolio</title>
+<meta name="description" content="Meta Ads Specialist and Media Buyer. Strategic Facebook and Instagram advertising, lead generation, campaign scaling and performance tracking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+[hidden]{display:none!important}
+img{max-width:100%}
+/* Layout: dark single-column editorial flow, sticky glass nav, hero with live analytics canvas, alternating surface bands. */
+:root{
+  --bg:#0a0b10; --surface:#11131b; --surface-2:#181b26; --line:#252a3a;
+  --fg:#eceef6; --muted:#98a0b6; --accent:#6c7bff; --accent-2:#a58bfa;
+  --ok:#52d6a0; --rose:#e9b8c4; --rose-bg:#1d1519;
+  --f-head:'Space Grotesk','Inter',system-ui,sans-serif;
+  --f-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  --nav-h:64px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 12px)}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden;margin:0}
+h1,h2,h3,h4{font-family:var(--f-head);line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:96px}
+.band{background:var(--surface);border-block:1px solid var(--line)}
+.eyebrow{font:500 12px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-2);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--accent-2)}
+.sec-head{display:grid;gap:16px;max-width:720px;margin-bottom:48px}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3rem)}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+.ph{color:var(--accent-2);border-bottom:1px dashed rgba(165,139,250,.55)}
+.grad{background:linear-gradient(100deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.btn-primary{background:linear-gradient(100deg,var(--accent),var(--accent-2));color:#0b0c14;box-shadow:0 8px 30px -10px rgba(108,123,255,.7)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 36px -10px rgba(108,123,255,.9)}
+.btn-ghost{border-color:var(--line);background:rgba(255,255,255,.02)}
+.btn-ghost:hover{border-color:var(--accent);background:rgba(108,123,255,.08);transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(10,11,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h);gap:16px}
+.logo{font:700 1.05rem var(--f-head);display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+.logo i{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#0b0c14;font:700 .8rem var(--f-head);font-style:normal}
+.links{display:flex;gap:26px;align-items:center}
+.links a{font-size:.9rem;color:var(--muted);transition:color .2s}
+.links a:hover,.links a.on{color:var(--fg)}
+.nav .btn{padding:10px 18px;font-size:.88rem}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;place-items:center}
+.burger svg{width:20px;height:20px}
+
+/* hero */
+.hero{position:relative;padding-top:72px;padding-bottom:88px;overflow:hidden}
+#fx{position:absolute;inset:0;width:100%;height:100%;opacity:.9;pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 78% 30%,rgba(108,123,255,.16),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(165,139,250,.1),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero-copy{display:grid;gap:26px;min-width:0}
+.hero h1{font-size:clamp(2.5rem,6vw,4.4rem);letter-spacing:-.035em}
+.hero .sub{color:var(--muted);font-size:1.12rem;max-width:560px}
+.role{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chip{font:500 12px/1 var(--f-mono);letter-spacing:.06em;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);color:var(--muted)}
+.chip.live{color:var(--ok);display:inline-flex;gap:8px;align-items:center}
+.chip.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(82,214,160,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(82,214,160,0)}100%{box-shadow:0 0 0 0 rgba(82,214,160,0)}}
+.name{font:600 1.05rem var(--f-head)}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.portrait{position:relative;justify-self:center;width:min(100%,380px);min-width:0}
+.avatar{aspect-ratio:4/5;border-radius:26px;border:1px solid var(--line);background:linear-gradient(160deg,var(--surface-2),var(--surface));overflow:hidden;display:grid;place-items:center;text-align:center;color:var(--muted);position:relative}
+.avatar img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.avatar div{display:grid;gap:10px;justify-items:center;padding:24px;font:500 12px/1.5 var(--f-mono);letter-spacing:.06em}
+.avatar svg{width:44px;height:44px;color:var(--accent-2)}
+.dash{position:absolute;left:-44px;bottom:-30px;width:250px;padding:16px;border-radius:16px;background:rgba(17,19,27,.92);border:1px solid var(--line);backdrop-filter:blur(10px);box-shadow:0 24px 60px -20px rgba(0,0,0,.8)}
+.dash h4{font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;margin-bottom:12px}
+.dash-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.dash-row div{background:var(--surface-2);border-radius:9px;padding:8px}
+.dash-row b{display:block;font:600 .95rem var(--f-mono);color:var(--muted)}
+.dash-row span{font:500 9px var(--f-mono);letter-spacing:.1em;color:var(--accent-2)}
+.dash svg.spark{width:100%;height:52px;display:block}
+.dash small{display:block;margin-top:8px;font:400 10px var(--f-mono);color:var(--muted)}
+.tag-float{position:absolute;right:-18px;top:30px;padding:10px 14px;border-radius:12px;background:rgba(17,19,27,.92);border:1px solid var(--line);font:500 12px var(--f-mono);display:flex;gap:8px;align-items:center;animation:float 6s ease-in-out infinite}
+.tag-float svg{width:16px;height:16px;color:var(--accent)}
+@keyframes float{50%{transform:translateY(-8px)}}
+
+/* overview */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.two>*{min-width:0}
+.about-copy{display:grid;gap:18px;color:var(--muted);font-size:1.05rem}
+.about-copy strong{color:var(--fg);font-weight:600}
+.exp-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.exp-list li{list-style:none;display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-size:.92rem;line-height:1.35;transition:border-color .2s,transform .2s}
+.exp-list li:hover{border-color:var(--accent);transform:translateY(-2px)}
+.exp-list svg{flex:none;width:18px;height:18px;color:var(--accent)}
+ul{padding:0;margin:0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{padding:28px 24px;border:1px solid var(--line);border-radius:18px;background:var(--bg);display:grid;gap:10px;align-content:start;min-width:0}
+.stat .n{font:700 clamp(2.2rem,4vw,3.2rem)/1 var(--f-head);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat .l{color:var(--muted);font-size:.95rem}
+.stat svg{width:22px;height:22px;color:var(--accent-2)}
+.stat.txt .n{font-size:1.35rem;line-height:1.2;letter-spacing:-.02em}
+.note{margin-top:16px;font:400 12px var(--f-mono);color:var(--muted)}
+
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:28px;border:1px solid var(--line);border-radius:18px;background:var(--surface);display:grid;gap:14px;align-content:start;transition:border-color .25s,transform .25s,background .25s;min-width:0;position:relative;overflow:hidden}
+.card:hover{border-color:rgba(108,123,255,.6);transform:translateY(-4px);background:var(--surface-2)}
+.ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(108,123,255,.12);color:var(--accent);border:1px solid rgba(108,123,255,.25)}
+.ico svg{width:22px;height:22px}
+.card h3{font-size:1.2rem}
+.card p{color:var(--muted);font-size:.95rem}
+.band .card{background:var(--bg)}
+.band .card:hover{background:var(--surface-2)}
+
+/* skills */
+.skill-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill-cols h3{font-size:1.05rem;display:flex;gap:10px;align-items:center}
+.skill-cols h3 svg{width:20px;height:20px;color:var(--accent-2)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:9px 13px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);font-size:.88rem;transition:border-color .2s,color .2s}
+.pill:hover{border-color:var(--accent)}
+.pill svg{width:15px;height:15px;color:var(--accent)}
+
+/* work */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px;scrollbar-width:thin}
+.tab{flex:none;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:.9rem;color:var(--muted);transition:all .2s}
+.tab:hover{color:var(--fg);border-color:var(--accent)}
+.tab[aria-selected="true"]{background:linear-gradient(100deg,var(--accent),var(--accent-2));color:#0b0c14;border-color:transparent;font-weight:600}
+.case{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--bg)}
+.case>*{min-width:0}
+.shot{aspect-ratio:4/3;border-radius:16px;border:1px dashed var(--line);background:repeating-linear-gradient(135deg,var(--surface) 0 14px,var(--surface-2) 14px 28px);display:grid;place-items:center;text-align:center;color:var(--muted);overflow:hidden;position:relative}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot div{display:grid;gap:8px;justify-items:center;padding:16px;font:500 12px/1.5 var(--f-mono)}
+.shot svg{width:30px;height:30px;color:var(--accent-2)}
+.case-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.case h3{font-size:1.5rem;margin-bottom:6px}
+.fields{display:grid;gap:0;margin:0}
+.fields div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.fields div:first-child{border-top:0}
+.fields dt{font:500 11px/1.6 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.fields dd{margin:0;font-size:.95rem}
+.result{color:var(--ok)}
+
+.gal-head{display:grid;gap:6px;margin:56px 0 20px}
+.gal-head h3{font-size:1.4rem}
+.gal-head p{color:var(--muted);font-size:.95rem;max-width:620px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal button{padding:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden;cursor:zoom-in;display:grid;text-align:left;transition:border-color .2s,transform .2s;min-width:0}
+.gal button:hover{border-color:var(--accent);transform:translateY(-3px)}
+.gal img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top left;display:block;background:#fff}
+.gal span{padding:9px 12px;font:500 11px var(--f-mono);letter-spacing:.04em;color:var(--muted)}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,6,10,.93);display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lb figure{margin:0;display:grid;gap:12px;justify-items:center;min-width:0}
+.lb img{max-width:100%;max-height:78vh;border-radius:10px;background:#fff}
+.lb figcaption{font:500 12px var(--f-mono);color:var(--muted);text-align:center}
+.lb-n,.lb-x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);cursor:pointer;display:grid;place-items:center}
+.lb-n:hover,.lb-x:hover{border-color:var(--accent)}
+.lb-x{position:absolute;top:max(16px,env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px));z-index:2}
+.lb svg{width:20px;height:20px}
+/* journey */
+.tl{position:relative;display:grid;gap:22px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--accent),var(--line))}
+.tl-item{position:relative;padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:6px}
+.tl-item::before{content:"";position:absolute;left:-31px;top:28px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.tl-item.now::before{background:var(--accent);box-shadow:0 0 0 5px rgba(108,123,255,.2)}
+.tl-item time{font:500 12px var(--f-mono);letter-spacing:.08em;color:var(--accent-2)}
+.tl-item h3{font-size:1.15rem}
+.tl-item p{color:var(--muted);font-size:.95rem}
+.prev{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--bg);display:grid;gap:14px;align-content:start}
+.prev h3{font-size:1.1rem;display:flex;gap:10px;align-items:center}
+.prev h3 svg{width:18px;height:18px;color:var(--muted)}
+.prev li{list-style:none;padding:12px 0;border-top:1px solid var(--line);display:grid;gap:2px;font-size:.92rem}
+.prev li span{color:var(--muted);font-size:.85rem}
+
+/* brand */
+.brand{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding:36px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(135deg,var(--rose-bg),var(--surface) 60%);align-items:center}
+.brand>*{min-width:0}
+.brand .eyebrow{color:var(--rose)}
+.brand .eyebrow::before{background:var(--rose)}
+.brand h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:14px 0}
+.brand p{color:var(--muted)}
+.venture{display:inline-flex;gap:8px;align-items:center;margin-top:18px;padding:9px 14px;border-radius:999px;background:rgba(233,184,196,.1);border:1px solid rgba(233,184,196,.3);color:var(--rose);font:500 12px var(--f-mono);letter-spacing:.04em}
+.venture svg{width:14px;height:14px}
+.values{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.values span{padding:7px 12px;border-radius:999px;border:1px solid var(--line);font-size:.85rem;color:var(--fg)}
+.preview{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.preview>div{border-radius:14px;border:1px dashed rgba(233,184,196,.35);background:rgba(233,184,196,.05);display:grid;place-items:center;text-align:center;aspect-ratio:1;color:var(--rose);font:500 11px/1.5 var(--f-mono);overflow:hidden}
+.preview>div.logo-ph{grid-column:1/-1;aspect-ratio:3/1}
+.preview img{width:100%;height:100%;object-fit:cover}
+.preview svg{width:22px;height:22px;display:block;margin:0 auto 6px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--surface);display:grid;gap:10px;position:relative;min-width:0}
+.step .no{font:700 2.4rem/1 var(--f-mono);color:transparent;-webkit-text-stroke:1px var(--accent);opacity:.9}
+.step h3{font-size:1.15rem}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.why li{list-style:none;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--bg);display:grid;gap:12px;align-content:start;font-weight:500;line-height:1.35;transition:border-color .2s,transform .2s}
+.why li:hover{border-color:var(--accent);transform:translateY(-3px)}
+.why svg{width:22px;height:22px;color:var(--accent)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+.contact>*{min-width:0}
+.contact h2{font-size:clamp(2rem,4.4vw,3.2rem);margin:16px 0}
+.contact p.lead{color:var(--muted);font-size:1.05rem}
+.ways{display:grid;gap:12px;margin-top:28px}
+.way{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);min-width:0}
+.way svg{flex:none;width:20px;height:20px;color:var(--accent)}
+.way small{display:block;font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.way .v{overflow-wrap:anywhere}
+.way a.v:hover{color:var(--accent-2)}
+.copy{margin-left:auto;flex:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:500 11px var(--f-mono);cursor:pointer;color:var(--muted)}
+.copy:hover{border-color:var(--accent);color:var(--fg)}
+form{display:grid;gap:16px;padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--surface)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:8px;font-size:.85rem;color:var(--muted);min-width:0}
+input,textarea,select{width:100%;padding:13px 14px;border-radius:11px;border:1px solid var(--line);background:var(--bg);transition:border-color .2s;color:var(--fg)}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(108,123,255,.2)}
+textarea{min-height:130px;resize:vertical}
+#status{min-height:1.4em;font-size:.9rem;color:var(--muted)}
+.hint{font-size:.82rem;color:var(--muted);margin-top:-4px}
+.wa-link{color:var(--accent-2);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+#status.ok{color:var(--ok)}
+#status.err{color:#ff8a8a}
+
+footer{padding-block:36px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.pre{opacity:0;transform:translateY(22px)}
+.pre.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}
+
+@media (max-width:980px){
+  .gal{grid-template-columns:repeat(3,1fr)}
+  section{padding-block:72px}
+  .hero .wrap,.two,.case,.brand,.contact{grid-template-columns:1fr}
+  .hero .wrap{gap:64px}
+  .stats,.why{grid-template-columns:1fr 1fr}
+  .grid-3,.steps,.skill-cols{grid-template-columns:1fr 1fr}
+  .dash{left:0}
+  .tag-float{right:0}
+  .links{position:absolute;top:var(--nav-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(16px,env(safe-area-inset-left,0px)) 16px;display:none}
+  .links.open{display:flex}
+  .links a{padding:14px 4px;border-bottom:1px solid var(--line)}
+  .links .btn{margin-top:12px;border-bottom:0}
+  .burger{display:grid}
+}
+@media (max-width:640px){
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .lb{grid-template-columns:1fr;grid-template-rows:1fr auto;align-content:center}
+  .lb-n{position:absolute;bottom:max(16px,env(safe-area-inset-bottom,0px))}
+  .lb-prev{left:max(16px,env(safe-area-inset-left,0px))}
+  .lb-next{right:max(16px,env(safe-area-inset-right,0px))}
+  section{padding-block:60px}
+  .stats,.why,.grid-3,.steps,.skill-cols,.exp-list,.row2{grid-template-columns:1fr}
+  .fields div{grid-template-columns:1fr;gap:4px}
+  .case,.brand,form{padding:20px}
+  .dash{position:relative;left:0;bottom:0;width:100%;margin-top:16px}
+  .tag-float{display:none}
+  .cta .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+  .pre{opacity:1;transform:none}
+}
+</style>
+
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="Home"><i data-bind="initials">MA</i><span data-bind="name">Mazhar Awais</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i data-lucide="menu"></i></button>
+    <nav class="links" id="links" aria-label="Primary">
+      <a href="#about">Overview</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#journey">Journey</a>
+      <a href="#process">Process</a>
+      <a class="btn btn-primary" href="#contact">Let's Work Together</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="role"><span class="chip live">Available for new projects</span><span class="chip">Meta Ads Specialist | Media Buyer</span><span class="chip">Lahore, Pakistan · Remote</span></div>
+      <p class="name"><span data-bind="name">Mazhar Awais</span></p>
+      <h1>Turning Paid Advertising Into <span class="grad">Profitable Growth.</span></h1>
+      <p class="sub">I'm a results-driven Meta Ads Specialist helping businesses grow through strategic advertising, data-driven decisions, and performance-focused campaign management.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#work">View My Work <i data-lucide="arrow-right"></i></a>
+        <a class="btn btn-ghost" href="#contact">Let's Work Together</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="avatar" id="avatar"><div><i data-lucide="user-round"></i>[ PROFILE IMAGE ]<br>Set profileImage in CONFIG</div></div>
+      <div class="tag-float"><i data-lucide="target"></i>Meta Ads Manager</div>
+          </div>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section id="about">
+  <div class="wrap two">
+    <div class="sec-head" style="margin:0">
+      <span class="eyebrow">Professional overview</span>
+      <h2>An experienced Media Buyer, specialising in Meta.</h2>
+      <div class="about-copy">
+        <p>I plan, launch and scale paid advertising on <strong>Facebook and Instagram</strong>, with a working method built on research, structured testing and clear reporting.</p>
+        <p>Every account starts with the business objective. From there I build the funnel, the audiences and the creative tests that move a campaign toward that goal, and I keep budgets disciplined while winners scale.</p>
+      </div>
+    </div>
+    <ul class="exp-list" aria-label="Areas of experience">
+      <li><i data-lucide="megaphone"></i>Facebook and Instagram Ads</li>
+      <li><i data-lucide="users"></i>Lead generation campaigns</li>
+      <li><i data-lucide="trending-up"></i>Campaign scaling and optimisation</li>
+      <li><i data-lucide="repeat"></i>Retargeting strategies</li>
+      <li><i data-lucide="mouse-pointer-click"></i>Conversion-focused advertising</li>
+      <li><i data-lucide="flask-conical"></i>Creative testing and optimisation</li>
+      <li><i data-lucide="search"></i>Audience research and segmentation</li>
+      <li><i data-lucide="bar-chart-3"></i>Performance tracking and reporting</li>
+      <li><i data-lucide="wallet"></i>Campaign budget management</li>
+      <li><i data-lucide="filter"></i>Marketing funnel strategy</li>
+    </ul>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="band" id="stats" style="padding-block:72px">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><i data-lucide="banknote"></i><div class="n"><span data-count="1" data-prefix="$" data-suffix="M+">$1M+</span></div><div class="l">Ad spend managed</div></div>
+      <div class="stat"><i data-lucide="briefcase"></i><div class="n"><span data-count="70" data-suffix="+">70+</span></div><div class="l">Clients worked with</div></div>
+      <div class="stat txt"><i data-lucide="layers"></i><div class="n">Multiple campaigns</div><div class="l">Experience managing many advertising campaigns at once</div></div>
+      <div class="stat txt"><i data-lucide="rocket"></i><div class="n">Strategy, testing, scaling</div><div class="l">The full campaign cycle, end to end</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Core services</span><h2>What I do for the businesses I work with.</h2><p>Seven focused services that cover the whole life of a Meta advertising account.</p></div>
+    <div class="grid-3" id="service-grid"></div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section class="band" id="expertise">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Expertise and tools</span><h2>Platforms, tracking and strategy.</h2></div>
+    <div class="skill-cols">
+      <div class="card"><h3 style="display:flex;gap:10px;align-items:center"><span class="ico"><i data-lucide="monitor-play"></i></span>Advertising platforms</h3><div class="pills">
+        <span class="pill"><i data-lucide="layout-dashboard"></i>Meta Ads Manager</span><span class="pill"><i data-lucide="facebook"></i>Facebook Ads</span><span class="pill"><i data-lucide="instagram"></i>Instagram Ads</span><span class="pill"><i data-lucide="music-2"></i>TikTok Ads</span></div></div>
+      <div class="card"><h3 style="display:flex;gap:10px;align-items:center"><span class="ico"><i data-lucide="activity"></i></span>Tracking and analytics</h3><div class="pills">
+        <span class="pill"><i data-lucide="radar"></i>Meta Pixel</span><span class="pill"><i data-lucide="server"></i>Conversion API</span><span class="pill"><i data-lucide="crosshair"></i>Event Tracking</span><span class="pill"><i data-lucide="link"></i>UTM Tracking</span><span class="pill"><i data-lucide="file-bar-chart"></i>Campaign Reporting</span><span class="pill"><i data-lucide="line-chart"></i>ROAS, CPA, CPC, CPM and CTR analysis</span></div></div>
+      <div class="card"><h3 style="display:flex;gap:10px;align-items:center"><span class="ico"><i data-lucide="compass"></i></span>Marketing strategy</h3><div class="pills">
+        <span class="pill"><i data-lucide="flask-conical"></i>Creative Testing</span><span class="pill"><i data-lucide="wallet"></i>Budget Optimisation</span><span class="pill"><i data-lucide="trending-up"></i>Campaign Scaling</span><span class="pill"><i data-lucide="split"></i>A/B Testing</span><span class="pill"><i data-lucide="search"></i>Audience Research</span><span class="pill"><i data-lucide="gauge"></i>Performance Analysis</span><span class="pill"><i data-lucide="layout-template"></i>GoHighLevel landing pages</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Featured projects and case studies</span><h2>How I run campaigns, one project at a time.</h2><p>Overviews of the Meta advertising work I do, alongside real Ads Manager views.</p></div>
+    <div class="tabs" role="tablist" id="tabs" aria-label="Project categories"></div>
+    <article class="case" id="case" role="tabpanel"></article>
+    <div class="gal-head"><h3>From the ad accounts</h3><p>Real Meta Ads Manager views from lead generation accounts I have managed. Select a screenshot to enlarge it.</p></div>
+    <div class="gal" id="gal"></div>
+    <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Ads Manager screenshot">
+      <button class="lb-x" id="lb-x" type="button" aria-label="Close"><i data-lucide="x"></i></button>
+      <button class="lb-n lb-prev" id="lb-prev" type="button" aria-label="Previous screenshot"><i data-lucide="chevron-left"></i></button>
+      <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+      <button class="lb-n lb-next" id="lb-next" type="button" aria-label="Next screenshot"><i data-lucide="chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section class="band" id="journey">
+  <div class="wrap two">
+    <div>
+      <div class="sec-head" style="margin-bottom:32px"><span class="eyebrow">Professional journey</span><h2>Built around Meta media buying.</h2></div>
+      <div class="tl">
+        <div class="tl-item now"><time>Feb 2026 to present</time><h3>Meta Ads Expert, Independent Contractor</h3><p>Working with New Client Acquisition, an agency running ads for gyms across the UK and now in Europe and the US. I analyse Ads Manager data, own campaign strategy, budget allocation and performance optimisation across lead funnels, and build campaign structures for audience targeting, creative testing and tracking. Remote contract, United Kingdom.</p></div>
+        <div class="tl-item"><time>Dec 2025 to Feb 2026</time><h3>Media Manager, Aspire Media Marketing</h3><p>Managed digital advertising campaigns for client accounts, supported detailed performance reporting, and built landing pages and automations in GoHighLevel to drive lead generation. Full-time, remote, Canada.</p></div>
+        <div class="tl-item"><time>Nov 2023 to Jan 2026</time><h3>Facebook Ads Associate, Carpe Diem Team</h3><p>Planned, managed and optimised Meta campaigns for multiple clients, with A/B testing and audience targeting. Generated 1,200+ qualified leads for UK fitness gyms with 70%+ conversion rates. Managed pixels, UTM parameters and weekly reports.</p></div>
+      </div>
+    </div>
+    <div class="prev" style="margin-top:72px">
+      <h3><i data-lucide="history"></i>Previous experience</h3>
+      <p style="color:var(--muted);font-size:.92rem">Operations and analysis work before media buying, plus an MBA (Marketing) from UVAS Business School.</p>
+      <ul>
+        <li><b>Work Force Manager</b><span>Mindbridge Pvt. Ltd · 2021 to 2023</span><span>Forecasting, capacity planning and performance reporting for senior leadership.</span></li>
+        <li><b>Billing Supervisor</b><span>Web Concepts (PVT) LTD · 2019 to 2021</span><span>Invoicing and account reconciliation, cutting variance by 25%.</span></li>
+        <li><b>Field Monitoring Officer</b><span>EY Field Rhodes · 2014 to 2018</span><span>Quality and compliance monitoring of PSDF partner institutes.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="band" id="process">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Working approach</span><h2>A repeatable process for every campaign.</h2></div>
+    <div class="steps">
+      <div class="step"><span class="no">01</span><h3>Research and Discovery</h3><p>Understanding the business, target audience, market, and objectives.</p></div>
+      <div class="step"><span class="no">02</span><h3>Strategy Development</h3><p>Building an advertising strategy based on business goals.</p></div>
+      <div class="step"><span class="no">03</span><h3>Campaign Setup</h3><p>Creating campaign structures, audiences, tracking, and creatives.</p></div>
+      <div class="step"><span class="no">04</span><h3>Testing and Optimisation</h3><p>Testing creatives, audiences, placements, and campaign performance.</p></div>
+      <div class="step"><span class="no">05</span><h3>Scaling</h3><p>Increasing investment in winning campaigns while monitoring efficiency.</p></div>
+      <div class="step"><span class="no">06</span><h3>Reporting</h3><p>Providing transparent performance updates and actionable insights.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Why work with me</span><h2>Clear thinking, tested often.</h2></div>
+    <ul class="why">
+      <li><i data-lucide="database"></i>Data-driven decision-making</li>
+      <li><i data-lucide="map"></i>Strategic campaign planning</li>
+      <li><i data-lucide="target"></i>Focus on business objectives</li>
+      <li><i data-lucide="flask-conical"></i>Continuous testing and optimisation</li>
+      <li><i data-lucide="message-square-text"></i>Transparent communication</li>
+      <li><i data-lucide="users-round"></i>Experience managing multiple clients</li>
+      <li><i data-lucide="zap"></i>Performance-focused mindset</li>
+      <li><i data-lucide="bar-chart-3"></i>Understanding of advertising analytics</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="band" id="contact">
+  <div class="wrap contact">
+    <div>
+      <span class="eyebrow">Contact</span>
+      <h2>Let's Grow Your <span class="grad">Business Together.</span></h2>
+      <p class="lead">Tell me about your goals, your offer and where your ads stand today. I'll reply with next steps.</p>
+      <div class="ways">
+        <div class="way"><i data-lucide="mail"></i><div><small>Email</small><a class="v" data-bind="email" data-href="mailto:aa.mazhar26@gmail.com">aa.mazhar26@gmail.com</a></div><button class="copy" type="button" data-copy="email">Copy</button></div>
+        <div class="way"><i data-lucide="linkedin"></i><div><small>LinkedIn</small><a class="v" data-bind="linkedin" data-href="linkedin" target="_blank" rel="noopener">linkedin.com/in/mazhar-awais-6614b4157</a></div><button class="copy" type="button" data-copy="linkedin">Copy</button></div>
+        <div class="way"><i data-lucide="message-circle"></i><div><small>WhatsApp</small><a class="v" data-bind="whatsapp" data-href="whatsapp" target="_blank" rel="noopener">+92 322 7715889</a></div><button class="copy" type="button" data-copy="whatsapp">Copy</button></div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <div class="row2">
+        <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+        <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="row2">
+        <label for="f-co">Business or website<input id="f-co" name="business"></label>
+        <label for="f-budget">Monthly ad budget<select id="f-budget" name="budget"><option value="">Select a range</option><option>Under $5k</option><option>$5k to $20k</option><option>$20k to $100k</option><option>$100k+</option></select></label>
+      </div>
+      <label for="f-msg">About your project<textarea id="f-msg" name="message" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Discuss Your Project <i data-lucide="send"></i></button>
+      <p class="hint">Submitting opens WhatsApp with your message filled in, ready for you to send.</p>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> <span data-bind="name">Mazhar Awais</span>. Meta Ads Specialist | Media Buyer.</span><a href="#home">Back to top</a></div></footer>
+
+<script src="js/lucide.min.js"></script>
+<script>
+/* ============ EDIT YOUR CONTENT HERE ============
+   Images: paste a public image URL or a data: URI. Leave '' to keep the placeholder.
+   Stats ($2M+, 70+) are draft claims: verify them before publishing. */
+const CONFIG = {
+  name: 'Mazhar Awais',
+  email: 'aa.mazhar26@gmail.com',
+  linkedin: 'linkedin.com/in/mazhar-awais-6614b4157',
+  linkedinUrl: 'https://www.linkedin.com/in/mazhar-awais-6614b4157',
+  whatsapp: '+92 322 7715889',
+  whatsappUrl: 'https://wa.me/923227715889',
+  profileImage: 'assets/profile.jpg'
+};
+
+const SERVICES = [
+  ['megaphone','Meta Ads Management','Facebook and Instagram advertising campaign creation, management, optimisation, and scaling.'],
+  ['users','Lead Generation','Building and managing lead generation campaigns to attract qualified prospects.'],
+  ['trending-up','Campaign Scaling','Identifying winning campaigns, audiences, and creatives to increase advertising performance.'],
+  ['repeat','Retargeting Strategies','Re-engaging website visitors, previous leads, and potential customers.'],
+  ['flask-conical','Creative Testing and Optimisation','Testing different ad creatives, formats, messaging, and angles to identify winning combinations.'],
+  ['activity','Tracking and Analytics','Pixel implementation, Conversion API, event tracking, performance monitoring, and reporting.'],
+  ['compass','Campaign Strategy','Developing structured advertising strategies based on business objectives and target audiences.']
+];
+
+const CASES = [
+  {id:'fbig',tab:'Facebook and Instagram',title:'Facebook and Instagram advertising',tags:['Meta Ads Manager','Placements'],image:'assets/ads-01.webp',focus:'Facebook and Instagram campaign management and optimisation.'},
+  {id:'scale',tab:'Scaling and Optimisation',title:'Campaign scaling and optimisation',tags:['Budget scaling','Efficiency tracking'],image:'assets/ads-12.webp',focus:'scaling the campaigns and audiences that perform best.'},
+  {id:'creative',tab:'Creative Testing',title:'Creative testing programme',tags:['A/B tests','Angles and formats'],image:'assets/ads-07.webp',focus:'testing creatives, formats and messaging to find winning angles.'},
+  {id:'perf',tab:'Performance Strategy',title:'Performance marketing strategy',tags:['Funnel strategy','Reporting'],image:'assets/ads-14.webp',focus:'structured strategy, funnel planning and clear performance reporting.'}
+].map(c=>({image:'',...c,fields:[
+  ['Project overview','New Client Acquisition, an agency running Meta ads for gyms across the UK and now expanding into Europe and the US. My focus: '+c.focus]
+]}));
+
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const isPh=v=>/^\[.*\]$/.test(v||'');
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const phHTML=t=>t.replace(/\[[^\]]+\]/g,m=>'<span class="ph">'+esc(m)+'</span>');
+
+/* bind config */
+const initials=(CONFIG.name.replace(/[\[\]]/g,'').split(/\s+/).map(w=>w[0]).join('').slice(0,2)||'YN').toUpperCase();
+$$('[data-bind]').forEach(el=>{
+  const k=el.dataset.bind;
+  if(k==='initials'){el.textContent=initials;return}
+  el.textContent=CONFIG[k];
+  if(el.dataset.href){el.href=el.dataset.href==='linkedin'?CONFIG.linkedinUrl:el.dataset.href==='whatsapp'?CONFIG.whatsappUrl:el.dataset.href}
+  if(isPh(CONFIG[k]))el.classList.add('ph');
+});
+$('#yr').textContent=new Date().getFullYear();
+if(CONFIG.profileImage){$('#avatar').innerHTML='<img alt="Portrait of '+esc(CONFIG.name)+'" src="'+esc(CONFIG.profileImage)+'">'}
+
+/* services */
+$('#service-grid').innerHTML=SERVICES.map(s=>'<div class="card"><span class="ico"><i data-lucide="'+s[0]+'"></i></span><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div>').join('');
+
+/* case studies */
+const tabs=$('#tabs'), caseEl=$('#case');
+tabs.innerHTML=CASES.map((c,i)=>'<button class="tab" role="tab" id="tab-'+c.id+'" aria-selected="'+(i===0)+'" data-i="'+i+'">'+c.tab+'</button>').join('');
+function showCase(i){
+  const c=CASES[i];
+  $$('.tab',tabs).forEach((t,j)=>t.setAttribute('aria-selected',j===i));
+  caseEl.setAttribute('aria-labelledby','tab-'+c.id);
+  const shot=c.image?'<img alt="Ads Manager screenshot for '+esc(c.title)+'" src="'+esc(c.image)+'">':'<div><i data-lucide="image-plus"></i>[ ADS MANAGER SCREENSHOT ]<br>Set image on this case in CASES</div>';
+  caseEl.innerHTML='<div><div class="shot">'+shot+'</div><div class="case-meta">'+c.tags.map(t=>'<span class="chip">'+t+'</span>').join('')+'</div></div>'+
+   '<div><h3>'+c.title+'</h3><dl class="fields">'+c.fields.map(f=>'<div><dt>'+f[0]+'</dt><dd'+(f[0]==='Key results'?' class="result"':'')+'>'+phHTML(esc(f[1]))+'</dd></div>').join('')+'</dl></div>';
+  lucide.createIcons();
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)showCase(+b.dataset.i)});
+tabs.addEventListener('keydown',e=>{
+  if(!['ArrowRight','ArrowLeft'].includes(e.key))return;
+  const cur=$$('.tab',tabs).findIndex(t=>t.getAttribute('aria-selected')==='true');
+  const n=(cur+(e.key==='ArrowRight'?1:-1)+CASES.length)%CASES.length;
+  showCase(n);$$('.tab',tabs)[n].focus();
+});
+showCase(0);
+
+/* mobile nav */
+const burger=$('#burger'), links=$('#links');
+burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');burger.setAttribute('aria-expanded','false')}});
+
+/* active nav link */
+const secs=['about','services','work','journey','process'].map(id=>document.getElementById(id));
+const navObs=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting)$$('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>s&&navObs.observe(s));
+
+/* animated counters */
+function runCount(el){
+  const to=+el.dataset.count,p=el.dataset.prefix||'',s=el.dataset.suffix||'';
+  const t0=performance.now(),d=1400;
+  (function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=p+Math.round(to*e)+(k<1?'':s);if(k<1)requestAnimationFrame(f)})(t0);
+}
+const cObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cObs.unobserve(e.target);runCount(e.target)}}),{threshold:.6});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$$('[data-count]').forEach(el=>cObs.observe(el));
+
+/* reveal on scroll (content stays visible if JS or observer fails) */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const rObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rObs.unobserve(e.target)}}),{threshold:.12});
+  $$('.card,.step,.why li,.tl-item,.stat,.case,.brand,.way').forEach(el=>{
+    const r=el.getBoundingClientRect();
+    if(r.top>innerHeight){el.classList.add('pre');rObs.observe(el)}
+  });
+}
+
+/* copy buttons */
+$$('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const v=CONFIG[b.dataset.copy];
+  try{await navigator.clipboard.writeText(v);b.textContent='Copied'}catch(e){
+    const r=document.createRange();r.selectNodeContents(b.closest('.way').querySelector('.v'));
+    const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'}
+  setTimeout(()=>b.textContent='Copy',1600);
+}));
+
+/* contact form */
+const form=$('#form'), status=$('#status');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  status.className='';status.textContent='';
+  const d=Object.fromEntries(new FormData(form));
+  if(!d.name.trim()||!/^\S+@\S+\.\S+$/.test(d.email)||!d.message.trim()){status.className='err';status.textContent='Add your name, a valid email and a short message.';return}
+  const lines=['Hi Mazhar, I found your portfolio and would like to discuss a project.','','Name: '+d.name.trim(),'Email: '+d.email.trim()];
+  if(d.business.trim())lines.push('Business or website: '+d.business.trim());
+  if(d.budget)lines.push('Monthly ad budget: '+d.budget);
+  lines.push('','Project: '+d.message.trim());
+  const url=CONFIG.whatsappUrl+'?text='+encodeURIComponent(lines.join('\n'));
+  status.className='ok';
+  status.innerHTML='Your message is ready. <a class="wa-link" target="_blank" rel="noopener" href="'+esc(url)+'">Open WhatsApp to send it</a>';
+  const link=status.querySelector('a');
+  link.click();
+});
+
+/* hero analytics canvas */
+(function(){
+  const cv=$('#fx'),ctx=cv.getContext('2d');let w,h,lines=[],bars=[],raf;
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function size(){const r=cv.getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1);w=r.width;h=r.height;cv.width=w*dpr;cv.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    lines=[0,1,2].map(i=>({y:h*(.25+i*.22),a:18+i*8,f:.004+i*.002,p:i*2,s:.0006+i*.0003}));
+    bars=Array.from({length:Math.max(12,Math.round(w/60))},(_,i)=>({x:i*(w/Math.max(12,Math.round(w/60)))+10,v:Math.random()}))}
+  function draw(t){
+    ctx.clearRect(0,0,w,h);
+    ctx.strokeStyle='rgba(120,130,180,.07)';ctx.lineWidth=1;
+    for(let x=0;x<w;x+=56){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke()}
+    for(let y=0;y<h;y+=56){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()}
+    bars.forEach((b,i)=>{const bh=(.25+.75*Math.abs(Math.sin(t*.0004+i)))*h*.22;ctx.fillStyle='rgba(108,123,255,.07)';ctx.fillRect(b.x,h-bh,22,bh)});
+    lines.forEach((l,i)=>{ctx.beginPath();for(let x=0;x<=w;x+=8){const y=l.y+Math.sin(x*l.f+t*l.s*3+l.p)*l.a-x*.04*(i+1)*.3;x?ctx.lineTo(x,y):ctx.moveTo(x,y)}
+      ctx.strokeStyle=i===0?'rgba(165,139,250,.35)':'rgba(108,123,255,.2)';ctx.lineWidth=1.5;ctx.stroke()});
+    if(!reduce)raf=requestAnimationFrame(draw);
+  }
+  size();draw(0);addEventListener('resize',()=>{size();if(reduce)draw(0)});
+  new IntersectionObserver(es=>{if(reduce)return;es[0].isIntersecting?(cancelAnimationFrame(raf),raf=requestAnimationFrame(draw)):cancelAnimationFrame(raf)}).observe(cv);
+})();
+
+/* ad account gallery */
+const SHOTS=Array.from({length:14},(_,i)=>({src:'assets/ads-'+String(i+1).padStart(2,'0')+'.webp',cap:'Meta Ads Manager · Fitness lead generation · Account '+String(i+1).padStart(2,'0')}));
+$('#gal').innerHTML=SHOTS.map((o,i)=>'<button type="button" data-i="'+i+'" aria-label="Enlarge '+esc(o.cap)+'"><img loading="lazy" alt="" src="'+o.src+'"><span>Account '+String(i+1).padStart(2,'0')+'</span></button>').join('');
+const lb=$('#lb'); let lbI=0,lbOpener=null;
+function lbShow(i){lbI=(i+SHOTS.length)%SHOTS.length;$('#lb-img').src=SHOTS[lbI].src;$('#lb-img').alt=SHOTS[lbI].cap;$('#lb-cap').textContent=SHOTS[lbI].cap+' ('+(lbI+1)+' of '+SHOTS.length+')'}
+function lbOpen(i,btn){lbOpener=btn;lbShow(i);lb.hidden=false;document.body.style.overflow='hidden';$('#lb-x').focus()}
+function lbClose(){lb.hidden=true;document.body.style.overflow='';if(lbOpener)lbOpener.focus()}
+$('#gal').addEventListener('click',e=>{const b=e.target.closest('button');if(b)lbOpen(+b.dataset.i,b)});
+$('#lb-x').addEventListener('click',lbClose);
+$('#lb-prev').addEventListener('click',()=>lbShow(lbI-1));
+$('#lb-next').addEventListener('click',()=>lbShow(lbI+1));
+lb.addEventListener('click',e=>{if(e.target===lb)lbClose()});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')lbShow(lbI-1);if(e.key==='ArrowRight')lbShow(lbI+1)});
+
+lucide.createIcons();
+</script>
+</body>
+</html>
