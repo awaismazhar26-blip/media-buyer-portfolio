@@ -487,7 +487,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <footer><div class="wrap"><span>© <span id="yr"></span> <span data-bind="name">Mazhar Awais</span>. Meta Ads Specialist | Media Buyer.</span><a href="#home">Back to top</a></div></footer>
 
-<script src="js/lucide.min.js"></script>
+<script src="lucide.min.js"></script>
 <script>
 /* ============ EDIT YOUR CONTENT HERE ============
    Images: paste a public image URL or a data: URI. Leave '' to keep the placeholder.
@@ -499,7 +499,7 @@ const CONFIG = {
   linkedinUrl: 'https://www.linkedin.com/in/mazhar-awais-6614b4157',
   whatsapp: '+92 322 7715889',
   whatsappUrl: 'https://wa.me/923227715889',
-  profileImage: 'assets/profile.jpg'
+  profileImage: 'profile.jpg'
 };
 
 const SERVICES = [
@@ -513,10 +513,10 @@ const SERVICES = [
 ];
 
 const CASES = [
-  {id:'fbig',tab:'Facebook and Instagram',title:'Facebook and Instagram advertising',tags:['Meta Ads Manager','Placements'],image:'assets/ads-01.webp',focus:'Facebook and Instagram campaign management and optimisation.'},
-  {id:'scale',tab:'Scaling and Optimisation',title:'Campaign scaling and optimisation',tags:['Budget scaling','Efficiency tracking'],image:'assets/ads-12.webp',focus:'scaling the campaigns and audiences that perform best.'},
-  {id:'creative',tab:'Creative Testing',title:'Creative testing programme',tags:['A/B tests','Angles and formats'],image:'assets/ads-07.webp',focus:'testing creatives, formats and messaging to find winning angles.'},
-  {id:'perf',tab:'Performance Strategy',title:'Performance marketing strategy',tags:['Funnel strategy','Reporting'],image:'assets/ads-14.webp',focus:'structured strategy, funnel planning and clear performance reporting.'}
+  {id:'fbig',tab:'Facebook and Instagram',title:'Facebook and Instagram advertising',tags:['Meta Ads Manager','Placements'],image:'ads-01.webp',focus:'Facebook and Instagram campaign management and optimisation.'},
+  {id:'scale',tab:'Scaling and Optimisation',title:'Campaign scaling and optimisation',tags:['Budget scaling','Efficiency tracking'],image:'ads-12.webp',focus:'scaling the campaigns and audiences that perform best.'},
+  {id:'creative',tab:'Creative Testing',title:'Creative testing programme',tags:['A/B tests','Angles and formats'],image:'ads-07.webp',focus:'testing creatives, formats and messaging to find winning angles.'},
+  {id:'perf',tab:'Performance Strategy',title:'Performance marketing strategy',tags:['Funnel strategy','Reporting'],image:'ads-14.webp',focus:'structured strategy, funnel planning and clear performance reporting.'}
 ].map(c=>({image:'',...c,fields:[
   ['Project overview','New Client Acquisition, an agency running Meta ads for gyms across the UK and now expanding into Europe and the US. My focus: '+c.focus]
 ]}));
@@ -641,7 +641,7 @@ form.addEventListener('submit',e=>{
 })();
 
 /* ad account gallery */
-const SHOTS=Array.from({length:14},(_,i)=>({src:'assets/ads-'+String(i+1).padStart(2,'0')+'.webp',cap:'Meta Ads Manager · Fitness lead generation · Account '+String(i+1).padStart(2,'0')}));
+const SHOTS=Array.from({length:14},(_,i)=>({src:'ads-'+String(i+1).padStart(2,'0')+'.webp',cap:'Meta Ads Manager · Fitness lead generation · Account '+String(i+1).padStart(2,'0')}));
 $('#gal').innerHTML=SHOTS.map((o,i)=>'<button type="button" data-i="'+i+'" aria-label="Enlarge '+esc(o.cap)+'"><img loading="lazy" alt="" src="'+o.src+'"><span>Account '+String(i+1).padStart(2,'0')+'</span></button>').join('');
 const lb=$('#lb'); let lbI=0,lbOpener=null;
 function lbShow(i){lbI=(i+SHOTS.length)%SHOTS.length;$('#lb-img').src=SHOTS[lbI].src;$('#lb-img').alt=SHOTS[lbI].cap;$('#lb-cap').textContent=SHOTS[lbI].cap+' ('+(lbI+1)+' of '+SHOTS.length+')'}
